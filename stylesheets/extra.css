@@ -1,9 +1,12 @@
 .cv {
-    color: rgb(255, 0, 0);
-  }
+  color: rgb(255, 0, 0);
+}
 .pdf {
-    color: rgb(179, 11, 0);
-  }
+  color: rgb(179, 11, 0);
+}
+.arxiv {
+  color: rgb(179, 27, 27);
+}
 .twitter {
   color: #1DA1F2;
 }
