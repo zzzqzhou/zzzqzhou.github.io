@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+<meta name="description" content="Personal homepage of Ziqi Zhou, featuring research, publications, and contact information.">
+
+<!-- begin SEO -->
+
+
+
+
+
+<title>Ziqi Zhou - Homepage</title>
+
+
+
+
+
+
+
+<meta property="og:locale" content="en">
+<meta property="og:site_name" content="Ziqi Zhou">
+<meta property="og:title" content="Ziqi Zhou">
+
+
+  <link rel="canonical" href="http://localhost:4000/CLAUDE/">
+  <meta property="og:url" content="http://localhost:4000/CLAUDE/">
+
+
+
+
+
+
+
+
+
+
+
+<!-- end SEO -->
+
+
+<meta name="HandheldFriendly" content="True">
+<meta name="MobileOptimized" content="320">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+
+<meta http-equiv="cleartype" content="on">
+<html lang="en" class="no-js">
+<head>
+  <base target="_blank">
+</head>
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+<link rel="manifest" href="/images/site.webmanifest">
+
+<meta name="msapplication-TileColor" content="#000000">
+<meta name="msapplication-TileImage" content="/images/mstile-144x144.png?v=M44lzPylqQ">
+<meta name="msapplication-config" content="/images/browserconfig.xml?v=M44lzPylqQ">
+<meta name="theme-color" content="#ffffff">
+
+<!-- 学术图标和增强的强调色样式 -->
+<link rel="stylesheet" href="/assets/css/academicons.css"/>
+<link rel="stylesheet" href="/assets/css/accent-enhancements.css"/>
+
+<script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+      processEscapes: true
+    }
+  });
+</script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
+
+<!-- 强调色增强的JavaScript动效 -->
+<script>
+// 页面加载后的滚动动画
+document.addEventListener('DOMContentLoaded', function() {
+  // 滚动触发动画
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+  
+  const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animate');
+      }
+    });
+  }, observerOptions);
+  
+  // 为元素添加动画类
+  document.querySelectorAll('.paper-box, .highlight-block').forEach(el => {
+    el.classList.add('fade-in-up');
+    observer.observe(el);
+  });
+  
+  // 为重要链接添加强调色效果
+  document.querySelectorAll('a[href*="pdf"], a[href*="github"], a[href*="arxiv"]').forEach(link => {
+    link.classList.add('link-accent');
+  });
+});
+
+// 动态添加装饰条
+document.addEventListener('DOMContentLoaded', function() {
+  const body = document.body;
+  body.classList.add('accent-border-top');
+});
+</script>
+
+<!-- end custom head snippets -->
+
+  </head>
+
+  <body>
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+    <div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <button class="hidden" aria-label="Toggle navigation menu"><div class="navicon"></div></button>
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item">
+            <a href="/#about-me">Homepage</a>
+          </li>
+          
+            <li class="masthead__menu-item">
+              <a href="/#about-me">About Me</a>
+            </li>
+          
+            <li class="masthead__menu-item">
+              <a href="/#-news">News</a>
+            </li>
+          
+            <li class="masthead__menu-item">
+              <a href="/#-publications">Publications</a>
+            </li>
+          
+            <li class="masthead__menu-item">
+              <a href="/#-education">Education</a>
+            </li>
+          
+            <li class="masthead__menu-item">
+              <a href="/#-awards">Awards</a>
+            </li>
+          
+            <li class="masthead__menu-item">
+              <a href="/#-services">Services</a>
+            </li>
+          
+        </ul>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div id="main" role="main" style="padding-bottom: 3em;">
+      
+  <div class="sidebar sticky">
+  
+
+<div itemscope itemtype="http://schema.org/Person" class="profile_box">
+
+  <div class="author__avatar">
+    <img src="/images/profile.jpg" class="author__avatar" alt="Ziqi Zhou">
+  </div>
+
+  <div class="author__content">
+    <h3 class="author__name">Ziqi Zhou</h3>
+    <p class="author__bio">Ph.D. Student, Rochester Institute of Technology</p>
+  </div>
+
+  <div class="author__urls-wrapper">
+    <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
+    <ul class="author__urls social-icons">
+      
+        <li><div style="white-space: normal; margin-bottom: 1em;"></div></li>
+      
+      
+        <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> Rochester, NY</li>
+      
+      
+      
+      
+        <li><a href="mailto:ziqi.zhou.cs@gmail.com"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
+      
+      
+       
+      
+      
+      
+      
+        <li><a href="https://www.linkedin.com/in/ziqi-zhou-067546138"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
+      
+      
+      
+      
+      
+      
+      
+        <li><a href="https://github.com/zzzqzhou"><i class="fab fa-fw fa-github" aria-hidden="true"></i> Github</a></li>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+        <li><a href="https://scholar.google.com/citations?user=fSIalncAAAAJ&hl=en"><i class="fas fa-fw fa-graduation-cap"></i> Google Scholar</a></li>
+      
+      
+      
+      
+      
+        <li><a href="/assets/Ziqi_Zhou_resume.pdf"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i> Curriculum Vitae</a></li>
+      
+      
+    </ul>
+      <div class="author__urls_sm">
+      
+      
+        <a href="mailto:ziqi.zhou.cs@gmail.com"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
+      
+      
+        <a href="/assets/Ziqi_Zhou_resume.pdf"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i></a>
+      
+      
+       
+      
+      
+      
+      
+        <a href="https://www.linkedin.com/in/ziqi-zhou-067546138"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i></a>
+      
+      
+      
+      
+      
+      
+      
+        <a href="https://github.com/zzzqzhou"><i class="fab fa-fw fa-github" aria-hidden="true"></i></a>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+        <a href="https://scholar.google.com/citations?user=fSIalncAAAAJ&hl=en"><i class="fas fa-fw fa-graduation-cap"></i></a>
+      
+      
+      
+      
+      
+    </div>
+  </div>
+</div>
+
+  
+  </div>
+
+    
+      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+        <meta itemprop="headline" content="CLAUDE.md">
+        <div class="page__inner-wrap">
+          <section class="page__content" itemprop="text">
+            <h1 id="claudemd">CLAUDE.md</h1>
+
+<p>This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.</p>
+
+<h2 id="what-this-is">What this is</h2>
+
+<p>Jinxiang Xie’s academic personal homepage at https://jxtse.github.io — a Jekyll site published via GitHub Pages, forked from <code class="language-plaintext highlighter-rouge">RayeRen/acad-homepage.github.io</code>. Note: <code class="language-plaintext highlighter-rouge">CLAUDE.md</code> and <code class="language-plaintext highlighter-rouge">AGENTS.md</code> are git-ignored, so this file stays local.</p>
+
+<h2 id="local-development">Local development</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bash run_server.sh        <span class="c"># = bundle exec jekyll liveserve, serves on http://127.0.0.1:4000</span>
+bundle <span class="nb">install</span>            <span class="c"># first time, or after Gemfile changes</span>
+</code></pre></div></div>
+
+<p>The site builds via the <code class="language-plaintext highlighter-rouge">github-pages</code> gem (Gemfile), which pins Jekyll to whatever GitHub Pages currently runs. The plugin allowlist in <code class="language-plaintext highlighter-rouge">_config.yml</code> mimics GitHub’s <code class="language-plaintext highlighter-rouge">--safe</code> mode — any new plugin must be added to both <code class="language-plaintext highlighter-rouge">plugins:</code> and <code class="language-plaintext highlighter-rouge">whitelist:</code> to work in production.</p>
+
+<p>Ruby/bundler notes (Ruby 3.4.1 on this machine): <code class="language-plaintext highlighter-rouge">webrick</code> is pinned to <code class="language-plaintext highlighter-rouge">~&gt; 1.8.0</code> because Jekyll 3.10’s servlet (<code class="language-plaintext highlighter-rouge">conditionally_inject_charset</code>) breaks on webrick 1.9.x. Live-reload uses Jekyll’s built-in <code class="language-plaintext highlighter-rouge">--livereload</code> flag — do <strong>not</strong> reintroduce the <code class="language-plaintext highlighter-rouge">hawkins</code> gem; its servlet doesn’t set <code class="language-plaintext highlighter-rouge">:MimeTypesCharset</code>, so it crashes Jekyll 3.10 on every request.</p>
+
+<p>There is no JS bundler. <code class="language-plaintext highlighter-rouge">assets/js/main.min.js</code> is checked-in pre-built; <code class="language-plaintext highlighter-rouge">assets/js/_main.js</code> is the source but is excluded from the build via <code class="language-plaintext highlighter-rouge">_config.yml</code>.</p>
+
+<h2 id="architecture">Architecture</h2>
+
+<p><strong>Content lives in three places:</strong></p>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">_pages/</code> — the top-level routes. <code class="language-plaintext highlighter-rouge">about.md</code> is <code class="language-plaintext highlighter-rouge">permalink: /</code> (the homepage); other pages (<code class="language-plaintext highlighter-rouge">cast.md</code>, <code class="language-plaintext highlighter-rouge">dsgram.md</code>, <code class="language-plaintext highlighter-rouge">skills.md</code>, <code class="language-plaintext highlighter-rouge">blog.md</code>) set their own permalinks and may opt out of the author sidebar with <code class="language-plaintext highlighter-rouge">author_profile: false</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">_posts/</code> — blog posts in <code class="language-plaintext highlighter-rouge">YYYY-MM-DD-slug.md</code> format, rendered via <code class="language-plaintext highlighter-rouge">_layouts/post.html</code>. Permalink shape is <code class="language-plaintext highlighter-rouge">/:categories/:title/</code>.</li>
+  <li><code class="language-plaintext highlighter-rouge">_data/navigation.yml</code> — masthead links (anchors into the homepage sections).</li>
+</ul>
+
+<p><strong>Page chrome:</strong> <code class="language-plaintext highlighter-rouge">_layouts/default.html</code> is the only real layout (<code class="language-plaintext highlighter-rouge">post.html</code> extends it). It composes <code class="language-plaintext highlighter-rouge">_includes/</code>: <code class="language-plaintext highlighter-rouge">head.html</code> + <code class="language-plaintext highlighter-rouge">head/custom.html</code> (favicon, project-page CSS, custom head), <code class="language-plaintext highlighter-rouge">masthead.html</code>, <code class="language-plaintext highlighter-rouge">sidebar.html</code> → <code class="language-plaintext highlighter-rouge">author-profile.html</code>, then <code class="language-plaintext highlighter-rouge">scripts.html</code> → <code class="language-plaintext highlighter-rouge">analytics.html</code> + <code class="language-plaintext highlighter-rouge">fetch_google_scholar_stats.html</code>. Project pages (cast/dsgram) pull in <code class="language-plaintext highlighter-rouge">assets/css/project-page.css</code> directly in their frontmatter content; the skills page uses <code class="language-plaintext highlighter-rouge">skills-page.css</code>.</p>
+
+<p><strong>Styling:</strong> <code class="language-plaintext highlighter-rouge">_sass/</code> is the Minimal-Mistakes-derived SCSS tree, compiled from <code class="language-plaintext highlighter-rouge">assets/css/main.scss</code>. Standalone CSS files (<code class="language-plaintext highlighter-rouge">accent-enhancements.css</code>, <code class="language-plaintext highlighter-rouge">project-page.css</code>, <code class="language-plaintext highlighter-rouge">skills-page.css</code>, <code class="language-plaintext highlighter-rouge">collapse.css</code>, <code class="language-plaintext highlighter-rouge">academicons.*</code>) live in <code class="language-plaintext highlighter-rouge">assets/css/</code> and are loaded via <code class="language-plaintext highlighter-rouge">&lt;link&gt;</code> tags rather than <code class="language-plaintext highlighter-rouge">@import</code>, so SCSS recompiles don’t pick them up.</p>
+
+<p><strong>Google Scholar citations</strong> are pulled in via a two-step pipeline:</p>
+<ol>
+  <li><code class="language-plaintext highlighter-rouge">.github/workflows/google_scholar_crawler.yaml</code> runs daily (08:00 UTC) and on <code class="language-plaintext highlighter-rouge">page_build</code>. It executes <code class="language-plaintext highlighter-rouge">google_scholar_crawler/main.py</code>, which uses <code class="language-plaintext highlighter-rouge">scholarly</code> to fetch citation data for the author ID set in repo secret <code class="language-plaintext highlighter-rouge">GOOGLE_SCHOLAR_ID</code> (currently hardcoded fallback <code class="language-plaintext highlighter-rouge">00fFhxQAAAAJ</code> in <code class="language-plaintext highlighter-rouge">main.py</code>). Output JSON is force-pushed to the <code class="language-plaintext highlighter-rouge">google-scholar-stats</code> branch.</li>
+  <li><code class="language-plaintext highlighter-rouge">_includes/fetch_google_scholar_stats.html</code> fetches <code class="language-plaintext highlighter-rouge">gs_data.json</code> from that branch (via jsDelivr CDN when <code class="language-plaintext highlighter-rouge">google_scholar_stats_use_cdn: true</code>) and writes the total into <code class="language-plaintext highlighter-rouge">#total_cit</code> plus per-paper counts into <code class="language-plaintext highlighter-rouge">.show_paper_citations[data=…]</code> elements. The “data” attribute is the Google Scholar paper ID (<code class="language-plaintext highlighter-rouge">citation_for_view=…</code> segment).</li>
+</ol>
+
+<p>If you edit <code class="language-plaintext highlighter-rouge">_config.yml</code>, the live-reload server will not pick up changes — restart <code class="language-plaintext highlighter-rouge">run_server.sh</code>.</p>
+
+<h2 id="known-issues-backlog">Known issues backlog</h2>
+
+<p><code class="language-plaintext highlighter-rouge">CODE_REVIEW_IMPROVEMENTS.md</code> tracks 15 outstanding items from a prior review (invalid HTML in head, hardcoded SEO, crawler workflow modernization, missing favicon assets, dead <code class="language-plaintext highlighter-rouge">collapse.css/js</code>, etc.). Consult it before touching head includes, the SEO pipeline, the crawler workflow, or favicons — your change may already be on the list.</p>
+
+          </section>
+        </div>
+      </article>
+    </div>
+
+    <script src="/assets/js/main.min.js"></script>
+
+
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id="></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', "");
+</script>
+
+
+<script>
+    $(document).ready(function () {
+        
+        var gsDataBaseUrl = 'https://cdn.jsdelivr.net/gh/zzzqzhou/zzzqzhou.github.io@'
+        
+        $.getJSON(gsDataBaseUrl + "google-scholar-stats/gs_data.json", function (data) {
+            var totalCitation = data['citedby']
+            document.getElementById('total_cit').innerHTML = totalCitation;
+            var citationEles = document.getElementsByClassName('show_paper_citations')
+            Array.prototype.forEach.call(citationEles, element => {
+                var paperId = element.getAttribute('data')
+                var numCitations = data['publications'][paperId]['num_citations']
+                element.innerHTML = '| Citations: ' + numCitations;
+            });
+        });
+    })
+</script>
+
+    <!-- 页脚信息 -->
+<footer class="site-footer" style="text-align: center; padding: 20px; font-size: 0.8em; color: #666;">
+  <p>Updated at 2026-05-01 | Template by <a href="https://github.com/RayeRen/acad-homepage.github.io" target="_blank" rel="noopener noreferrer">Raye Ren</a></p>
+</footer> 
+
+  </body>
+</html>

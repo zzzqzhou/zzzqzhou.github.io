@@ -1,0 +1,85 @@
+site_name: Ziqi
+site_description: Ziqi's Homepage
+site_url: https://zzzqzhou.github.io/
+site_author: Ziqi Zhou
+
+# Plugins
+plugins:
+  - search
+  - minify:
+      minify_html: true
+
+# Copyright
+copyright: Copyright &copy; Ziqi Zhou
+
+# Page tree
+nav:
+  - Home: index.md
+  # - Portfolio:
+  #   - Welcome: portfolio.md
+  #   - Jiming Temple and Xuanwu Lake (鸡鸣寺 & 玄武湖): photography/0000.md
+  #   - Tomb of Emperor Zhu Yuanzhang (明孝陵): photography/0001.md
+  #   - Xinanli and Confucius Temple (熙南里 & 夫子庙): photography/0002.md
+
+
+theme:
+  name: material
+  # logo: icons/RIT-00070A_RGB_TM.svg
+
+  icon:
+    logo: fontawesome/solid/graduation-cap
+  favicon: icons/RIT-00070A_RGB_TM.svg
+
+  features:
+    - navigation.tabs
+    - header.autohide
+
+  font:
+    text: Roboto
+    code: Roboto Mono
+  palette:
+    # Palette toggle for automatic mode
+    # - media: "(prefers-color-scheme)"
+    #   toggle:
+    #     icon: material/brightness-auto
+    #     name: Switch to light mode
+    # # Palette toggle for dark mode
+    # - media: "(prefers-color-scheme: dark)"
+    #   scheme: slate
+    #   toggle:
+    #     icon: material/brightness-4
+    #     name: Switch to system preference
+    # # Palette toggle for light mode
+    # - media: "(prefers-color-scheme: light)"
+    #   scheme: default 
+    #   toggle:
+    #     icon: material/brightness-7
+    #     name: Switch to dark mode
+
+  # Don't include MkDocs' JavaScript
+  include_search_page: false
+  search_index_only: true
+
+  # 404 page
+  static_templates:
+    - 404.html
+
+markdown_extensions:
+  - attr_list
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      options:
+        custom_icons:
+          - docs/icons
+
+extra_css:
+  - stylesheets/extra.css
+
+
+extra_javascript:
+  - javascripts/config.js
+  - https://polyfill.io/v3/polyfill.min.js?features=es6
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js

@@ -1,0 +1,19 @@
+# main links
+main:
+  - title: "about"
+    url: "/#about-me"
+
+  - title: "news"
+    url: "/#-news"
+
+  - title: "publications"
+    url: "/#-publications"
+
+  - title: "Education"
+    url: "/#-education"
+
+  - title: "awards"
+    url: "/#-awards"
+
+  - title: "services"
+    url: "/#-services"
