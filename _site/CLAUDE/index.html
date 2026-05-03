@@ -295,46 +295,49 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <p>This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.</p>
 
-<h2 id="what-this-is">What this is</h2>
+<h2 id="repo-purpose">Repo purpose</h2>
 
-<p>Jinxiang Xie’s academic personal homepage at https://jxtse.github.io — a Jekyll site published via GitHub Pages, forked from <code class="language-plaintext highlighter-rouge">RayeRen/acad-homepage.github.io</code>. Note: <code class="language-plaintext highlighter-rouge">CLAUDE.md</code> and <code class="language-plaintext highlighter-rouge">AGENTS.md</code> are git-ignored, so this file stays local.</p>
+<p>Personal academic homepage for Ziqi Zhou, deployed to GitHub Pages at https://zzzqzhou.github.io. Built on the AcadHomepage Jekyll template (a fork lineage of mmistakes/minimal-mistakes via academicpages).</p>
 
 <h2 id="local-development">Local development</h2>
 
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bash run_server.sh        <span class="c"># = bundle exec jekyll liveserve, serves on http://127.0.0.1:4000</span>
-bundle <span class="nb">install</span>            <span class="c"># first time, or after Gemfile changes</span>
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bundle <span class="nb">install</span>                              <span class="c"># one-time, installs github-pages + jekyll plugins from Gemfile</span>
+bash run_server.sh                          <span class="c"># = bundle exec jekyll serve --livereload  → http://127.0.0.1:4000</span>
+bundle <span class="nb">exec </span>jekyll build                    <span class="c"># build to _site/ without serving</span>
 </code></pre></div></div>
 
-<p>The site builds via the <code class="language-plaintext highlighter-rouge">github-pages</code> gem (Gemfile), which pins Jekyll to whatever GitHub Pages currently runs. The plugin allowlist in <code class="language-plaintext highlighter-rouge">_config.yml</code> mimics GitHub’s <code class="language-plaintext highlighter-rouge">--safe</code> mode — any new plugin must be added to both <code class="language-plaintext highlighter-rouge">plugins:</code> and <code class="language-plaintext highlighter-rouge">whitelist:</code> to work in production.</p>
+<p>There are no tests, no linter, and no JS build step — Jekyll compiles SCSS from <code class="language-plaintext highlighter-rouge">_sass/</code> + <code class="language-plaintext highlighter-rouge">assets/css/main.scss</code> directly. After editing <code class="language-plaintext highlighter-rouge">_config.yml</code>, restart the server (Jekyll does not hot-reload config).</p>
 
-<p>Ruby/bundler notes (Ruby 3.4.1 on this machine): <code class="language-plaintext highlighter-rouge">webrick</code> is pinned to <code class="language-plaintext highlighter-rouge">~&gt; 1.8.0</code> because Jekyll 3.10’s servlet (<code class="language-plaintext highlighter-rouge">conditionally_inject_charset</code>) breaks on webrick 1.9.x. Live-reload uses Jekyll’s built-in <code class="language-plaintext highlighter-rouge">--livereload</code> flag — do <strong>not</strong> reintroduce the <code class="language-plaintext highlighter-rouge">hawkins</code> gem; its servlet doesn’t set <code class="language-plaintext highlighter-rouge">:MimeTypesCharset</code>, so it crashes Jekyll 3.10 on every request.</p>
+<h2 id="where-content-vs-structure-lives">Where content vs. structure lives</h2>
 
-<p>There is no JS bundler. <code class="language-plaintext highlighter-rouge">assets/js/main.min.js</code> is checked-in pre-built; <code class="language-plaintext highlighter-rouge">assets/js/_main.js</code> is the source but is excluded from the build via <code class="language-plaintext highlighter-rouge">_config.yml</code>.</p>
-
-<h2 id="architecture">Architecture</h2>
-
-<p><strong>Content lives in three places:</strong></p>
 <ul>
-  <li><code class="language-plaintext highlighter-rouge">_pages/</code> — the top-level routes. <code class="language-plaintext highlighter-rouge">about.md</code> is <code class="language-plaintext highlighter-rouge">permalink: /</code> (the homepage); other pages (<code class="language-plaintext highlighter-rouge">cast.md</code>, <code class="language-plaintext highlighter-rouge">dsgram.md</code>, <code class="language-plaintext highlighter-rouge">skills.md</code>, <code class="language-plaintext highlighter-rouge">blog.md</code>) set their own permalinks and may opt out of the author sidebar with <code class="language-plaintext highlighter-rouge">author_profile: false</code>.</li>
-  <li><code class="language-plaintext highlighter-rouge">_posts/</code> — blog posts in <code class="language-plaintext highlighter-rouge">YYYY-MM-DD-slug.md</code> format, rendered via <code class="language-plaintext highlighter-rouge">_layouts/post.html</code>. Permalink shape is <code class="language-plaintext highlighter-rouge">/:categories/:title/</code>.</li>
-  <li><code class="language-plaintext highlighter-rouge">_data/navigation.yml</code> — masthead links (anchors into the homepage sections).</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">_pages/about.md</code></strong> — the entire visible homepage (bio, news, publications, education, awards, services). It is a single long Markdown file with embedded HTML; almost all content edits happen here. <code class="language-plaintext highlighter-rouge">permalink: /</code> makes it the site root.</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">_config.yml</code></strong> — site identity, author profile (sidebar), Google Scholar / analytics IDs, plugin allowlist. <code class="language-plaintext highlighter-rouge">google_scholar_stats_use_cdn: true</code> switches the live-citation fetch between jsDelivr and raw.githubusercontent.com.</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">_data/navigation.yml</code></strong> — top-nav entries.</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">_includes/</code></strong> — partials assembled by <code class="language-plaintext highlighter-rouge">_layouts/default.html</code>. Custom additions to <code class="language-plaintext highlighter-rouge">&lt;head&gt;</code> go in <code class="language-plaintext highlighter-rouge">_includes/head/custom.html</code> (e.g. extra CSS links). <code class="language-plaintext highlighter-rouge">_includes/fetch_google_scholar_stats.html</code> is the client-side script that pulls live citation counts.</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">_sass/</code> + <code class="language-plaintext highlighter-rouge">assets/css/</code></strong> — base theme styles in <code class="language-plaintext highlighter-rouge">_sass/</code>; site-specific overrides in <code class="language-plaintext highlighter-rouge">assets/css/accent-enhancements.css</code>, <code class="language-plaintext highlighter-rouge">project-page.css</code>, <code class="language-plaintext highlighter-rouge">skills-page.css</code>. <code class="language-plaintext highlighter-rouge">assets/css/main.scss</code> is the SCSS entry that imports <code class="language-plaintext highlighter-rouge">_sass/_*.scss</code>.</li>
 </ul>
 
-<p><strong>Page chrome:</strong> <code class="language-plaintext highlighter-rouge">_layouts/default.html</code> is the only real layout (<code class="language-plaintext highlighter-rouge">post.html</code> extends it). It composes <code class="language-plaintext highlighter-rouge">_includes/</code>: <code class="language-plaintext highlighter-rouge">head.html</code> + <code class="language-plaintext highlighter-rouge">head/custom.html</code> (favicon, project-page CSS, custom head), <code class="language-plaintext highlighter-rouge">masthead.html</code>, <code class="language-plaintext highlighter-rouge">sidebar.html</code> → <code class="language-plaintext highlighter-rouge">author-profile.html</code>, then <code class="language-plaintext highlighter-rouge">scripts.html</code> → <code class="language-plaintext highlighter-rouge">analytics.html</code> + <code class="language-plaintext highlighter-rouge">fetch_google_scholar_stats.html</code>. Project pages (cast/dsgram) pull in <code class="language-plaintext highlighter-rouge">assets/css/project-page.css</code> directly in their frontmatter content; the skills page uses <code class="language-plaintext highlighter-rouge">skills-page.css</code>.</p>
+<h2 id="google-scholar-citation-pipeline">Google Scholar citation pipeline</h2>
 
-<p><strong>Styling:</strong> <code class="language-plaintext highlighter-rouge">_sass/</code> is the Minimal-Mistakes-derived SCSS tree, compiled from <code class="language-plaintext highlighter-rouge">assets/css/main.scss</code>. Standalone CSS files (<code class="language-plaintext highlighter-rouge">accent-enhancements.css</code>, <code class="language-plaintext highlighter-rouge">project-page.css</code>, <code class="language-plaintext highlighter-rouge">skills-page.css</code>, <code class="language-plaintext highlighter-rouge">collapse.css</code>, <code class="language-plaintext highlighter-rouge">academicons.*</code>) live in <code class="language-plaintext highlighter-rouge">assets/css/</code> and are loaded via <code class="language-plaintext highlighter-rouge">&lt;link&gt;</code> tags rather than <code class="language-plaintext highlighter-rouge">@import</code>, so SCSS recompiles don’t pick them up.</p>
+<p>Citations on the homepage are populated at runtime, not at build time:</p>
 
-<p><strong>Google Scholar citations</strong> are pulled in via a two-step pipeline:</p>
 <ol>
-  <li><code class="language-plaintext highlighter-rouge">.github/workflows/google_scholar_crawler.yaml</code> runs daily (08:00 UTC) and on <code class="language-plaintext highlighter-rouge">page_build</code>. It executes <code class="language-plaintext highlighter-rouge">google_scholar_crawler/main.py</code>, which uses <code class="language-plaintext highlighter-rouge">scholarly</code> to fetch citation data for the author ID set in repo secret <code class="language-plaintext highlighter-rouge">GOOGLE_SCHOLAR_ID</code> (currently hardcoded fallback <code class="language-plaintext highlighter-rouge">00fFhxQAAAAJ</code> in <code class="language-plaintext highlighter-rouge">main.py</code>). Output JSON is force-pushed to the <code class="language-plaintext highlighter-rouge">google-scholar-stats</code> branch.</li>
-  <li><code class="language-plaintext highlighter-rouge">_includes/fetch_google_scholar_stats.html</code> fetches <code class="language-plaintext highlighter-rouge">gs_data.json</code> from that branch (via jsDelivr CDN when <code class="language-plaintext highlighter-rouge">google_scholar_stats_use_cdn: true</code>) and writes the total into <code class="language-plaintext highlighter-rouge">#total_cit</code> plus per-paper counts into <code class="language-plaintext highlighter-rouge">.show_paper_citations[data=…]</code> elements. The “data” attribute is the Google Scholar paper ID (<code class="language-plaintext highlighter-rouge">citation_for_view=…</code> segment).</li>
+  <li><code class="language-plaintext highlighter-rouge">google_scholar_crawler/main.py</code> runs in GitHub Actions (scheduled daily 08:00 UTC + on push). It calls <code class="language-plaintext highlighter-rouge">scholarly</code> with the <code class="language-plaintext highlighter-rouge">GOOGLE_SCHOLAR_ID</code> repo secret and writes <code class="language-plaintext highlighter-rouge">results/gs_data.json</code> + <code class="language-plaintext highlighter-rouge">results/gs_data_shieldsio.json</code>.</li>
+  <li>The Action commits those JSON files to a separate <strong><code class="language-plaintext highlighter-rouge">google-scholar-stats</code></strong> branch.</li>
+  <li>The browser fetches that JSON via jsDelivr (<code class="language-plaintext highlighter-rouge">cdn.jsdelivr.net/gh/&lt;repo&gt;@google-scholar-stats/...</code>) and injects citation counts into elements with <code class="language-plaintext highlighter-rouge">id="total_cit"</code> or class <code class="language-plaintext highlighter-rouge">show_paper_citations</code> (whose <code class="language-plaintext highlighter-rouge">data</code> attribute is the Scholar paper ID).</li>
 </ol>
 
-<p>If you edit <code class="language-plaintext highlighter-rouge">_config.yml</code>, the live-reload server will not pick up changes — restart <code class="language-plaintext highlighter-rouge">run_server.sh</code>.</p>
+<p>Editing publications in <code class="language-plaintext highlighter-rouge">about.md</code> only changes the listing; live citation numbers come from this branch. The crawler folder is excluded from the Jekyll build via <code class="language-plaintext highlighter-rouge">_config.yml</code>.</p>
 
-<h2 id="known-issues-backlog">Known issues backlog</h2>
+<h2 id="things-easy-to-miss">Things easy to miss</h2>
 
-<p><code class="language-plaintext highlighter-rouge">CODE_REVIEW_IMPROVEMENTS.md</code> tracks 15 outstanding items from a prior review (invalid HTML in head, hardcoded SEO, crawler workflow modernization, missing favicon assets, dead <code class="language-plaintext highlighter-rouge">collapse.css/js</code>, etc.). Consult it before touching head includes, the SEO pipeline, the crawler workflow, or favicons — your change may already be on the list.</p>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">_config.yml</code> <code class="language-plaintext highlighter-rouge">exclude:</code> drops <code class="language-plaintext highlighter-rouge">docs/</code>, <code class="language-plaintext highlighter-rouge">mkdocs/</code>, <code class="language-plaintext highlighter-rouge">google_scholar_crawler/</code>, <code class="language-plaintext highlighter-rouge">Gemfile</code>, <code class="language-plaintext highlighter-rouge">README</code>, etc. from the published site — don’t put site content there.</li>
+  <li><code class="language-plaintext highlighter-rouge">.gitignore</code> excludes <code class="language-plaintext highlighter-rouge">CLAUDE.md</code>, <code class="language-plaintext highlighter-rouge">AGENTS.md</code>, <code class="language-plaintext highlighter-rouge">_site/</code>, <code class="language-plaintext highlighter-rouge">push.sh</code>, <code class="language-plaintext highlighter-rouge">.claude/settings.local.json</code> — agent/scratch files won’t be committed by accident, but also won’t be visible to other clones.</li>
+  <li>The <code class="language-plaintext highlighter-rouge">GOOGLE_SCHOLAR_ID</code> in <code class="language-plaintext highlighter-rouge">google_scholar_crawler/main.py</code> is a hardcoded fallback; the Action reads from the env var (repo secret) at runtime.</li>
+  <li>Publication images live in <code class="language-plaintext highlighter-rouge">images/pub_images/</code> and are referenced by relative path from <code class="language-plaintext highlighter-rouge">about.md</code>.</li>
+</ul>
 
           </section>
         </div>
@@ -376,7 +379,7 @@ bundle <span class="nb">install</span>            <span class="c"># first time, 
 
     <!-- 页脚信息 -->
 <footer class="site-footer" style="text-align: center; padding: 20px; font-size: 0.8em; color: #666;">
-  <p>Updated at 2026-05-01 | Template by <a href="https://github.com/RayeRen/acad-homepage.github.io" target="_blank" rel="noopener noreferrer">Raye Ren</a></p>
+  <p>Updated at 2026-05-03 | Template by <a href="https://github.com/RayeRen/acad-homepage.github.io" target="_blank" rel="noopener noreferrer">Raye Ren</a></p>
 </footer> 
 
   </body>
