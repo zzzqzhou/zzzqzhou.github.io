@@ -57,17 +57,36 @@ My research focuses on <span class="primary-gradient-text">computer vision</span
 </div>
 
 # <i class="fas fa-fire"></i> News
-- *2025.08*: &nbsp;🎉 One paper accepted by **EMNLP (Findings) 2025**.
-- *2025.05*: &nbsp;Joined <span class="primary-gradient-text">NEC Laboratories America</span> as a research intern.
-- *2024.08*: &nbsp;Started Ph.D. at **Rochester Institute of Technology**, advised by Prof. <a href="https://ztao.cc/" class="link-accent">Zhiqiang Tao</a>.
-- *2024.07*: &nbsp;🎉 One paper accepted by **ECCV 2024**.
-- *2024.06*: &nbsp;Joined **Bosch AI** as a research intern, working with Dr. <a href="https://scholar.google.com/citations?user=XJLtaG4AAAAJ&hl=en" class="link-accent">Chaithanya Kumar Mummadi</a> and Dr. <a href="https://scholar.google.com/citations?user=uX5Y9XUAAAAJ&hl=en" class="link-accent">Chen Qiu</a>.
+- *2026.06*: &nbsp;🎉 One paper on Visual AutoRegressive Modeling is accepted by **IROS 2026**.
+- *2026.05*: I am recognized as an Outstanding Reviewer for **CVPR 2026**.
+- *2025.08*: &nbsp;🎉 One paper on Token Refinement for Visual AutoRegressive Modeling is accepted by **EMNLP (Findings) 2025**.
+- *2025.05*: &nbsp;I have joined **NEC Laboratories America** as a research intern.
+- *2024.08*: &nbsp;I have started my Ph.D. at **Rochester Institute of Technology**, advised by Prof. <a href="https://ztao.cc/" class="link-accent">Zhiqiang Tao</a>.
+- *2024.07*: &nbsp;🎉 One paper on Property-Level Image Segmentation is accepted by **ECCV 2024**.
+- *2024.06*: &nbsp;I have joined **Bosch AI** as a research intern, working with Dr. <a href="https://scholar.google.com/citations?user=XJLtaG4AAAAJ&hl=en" class="link-accent">Chaithanya Kumar Mummadi</a> and Dr. <a href="https://scholar.google.com/citations?user=uX5Y9XUAAAAJ&hl=en" class="link-accent">Chen Qiu</a>.
 
 <span class='anchor' id='-publications'></span>
 
 # <i class="fas fa-file-alt"></i> Selected Publications
 
 <!-- <small>"\*" denotes equal contribution.</small> -->
+
+<div class='paper-box floating-card'>
+  <div class='paper-box-image'>
+    <div class="badge pulse-accent">IROS 2026</div>
+    <img src='images/pub_images/iros_2026_perception_var.png' alt="Visual Self-Refinement" width="100%">
+  </div>
+  <div class='paper-box-text'>
+    <h3><a href="" style="color: inherit; text-decoration: none;">Visual Autoregressive Modeling Through Online Multi-Scale Preference Optimization for Low-Level Image Perception</a></h3>
+    <div class="authors"><strong>Ziqi Zhou</strong>, Jiamian Wang, Chen Qiu, Chaithanya Kumar Mummadi, Qi Yu, Zhiqiang Tao</div>
+    <div class="venue">In IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)</div>
+    <div class="links">
+      <!-- <a href="/cast/" class="btn-accent"><i class="fas fa-home"></i> Project</a> -->
+      <!-- <a href="" class="btn-accent"><i class="fas fa-file-alt"></i> ArXiv</a> -->
+      <!-- <a href="" class="btn-accent"><i class="fab fa-github"></i> Code</a> -->
+    </div>
+  </div>
+</div>
 
 <div class='paper-box floating-card'>
   <div class='paper-box-image'>
