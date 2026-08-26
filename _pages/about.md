@@ -26,7 +26,7 @@ Prior to RIT, I spent one year at <i class="fas fa-university"></i> **University
 <div class="quote-accent">
 My research focuses on <span class="primary-gradient-text">computer vision</span>, <span class="primary-gradient-text">multi-modal large language models</span>, and <span class="primary-gradient-text">generative AI</span> — and especially their intersection.
 </div>
-
+<!-- 
 <div class="highlight-blocks">
   <div class="highlight-block floating-card">
     <h3><i class="fas fa-microscope"></i> Research Interests</h3>
@@ -54,7 +54,7 @@ My research focuses on <span class="primary-gradient-text">computer vision</span
       <li>Formula 1</li>
     </ul>
   </div>
-</div>
+</div> -->
 
 # <i class="fas fa-fire"></i> News
 - *2026.06*: &nbsp;🎉 One paper on Visual AutoRegressive Modeling is accepted by **IROS 2026**.
