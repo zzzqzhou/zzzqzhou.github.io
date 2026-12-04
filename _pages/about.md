@@ -24,7 +24,7 @@ Hello! I am <span class="accent-text">Ziqi Zhou</span>, a Ph.D. student at the <
 Prior to RIT, I spent one year at <i class="fas fa-university"></i> **University of California, Santa Cruz** as a research assistant. I received my M.S. in Computer Science from <i class="fas fa-university"></i> **Nanjing University** in 2023, advised by Prof. <a href="https://cs.nju.edu.cn/shiyh/" class="link-accent">Yinghuan Shi</a>, and my B.Eng. in Computer Science from <i class="fas fa-university"></i> **Nanjing Normal University** in 2020, fortunately working with Prof. <a href="https://mlt-nnu.github.io/" class="link-accent">Wanqi Yang</a>.
 
 <div class="quote-accent">
-My research focuses on <span class="primary-gradient-text">computer vision</span>, <span class="primary-gradient-text">multi-modal large language models</span>, and <span class="primary-gradient-text">generative AI</span> — and especially their intersection.
+My research focuses on <span class="primary-gradient-text">computer vision</span>, <span class="primary-gradient-text">multi-modal large language models</span>, and <span class="primary-gradient-text">generative AI</span>.
 </div>
 <!-- 
 <div class="highlight-blocks">
