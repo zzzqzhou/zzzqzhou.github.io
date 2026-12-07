@@ -82,7 +82,7 @@ My research focuses on <span class="primary-gradient-text">computer vision</span
     <div class="venue">In IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)</div>
     <div class="links">
       <!-- <a href="/cast/" class="btn-accent"><i class="fas fa-home"></i> Project</a> -->
-      <!-- <a href="" class="btn-accent"><i class="fas fa-file-alt"></i> ArXiv</a> -->
+      <a href="https://arxiv.org/pdf/2612.06785" class="btn-accent"><i class="fas fa-file-alt"></i> ArXiv</a>
       <!-- <a href="" class="btn-accent"><i class="fab fa-github"></i> Code</a> -->
     </div>
   </div>
