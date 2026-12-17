@@ -57,6 +57,7 @@ My research focuses on <span class="primary-gradient-text">computer vision</span
 </div> -->
 
 # <i class="fas fa-fire"></i> News
+- *2026.12*: &nbsp;🎉 One paper on Multi-Objective Diffusion RL is accepted by **ICLR 2027**.
 - *2026.06*: &nbsp;🎉 One paper on Visual AutoRegressive Modeling is accepted by **IROS 2026**.
 - *2026.05*: I am recognized as an Outstanding Reviewer for **CVPR 2026**.
 - *2025.08*: &nbsp;🎉 One paper on Token Refinement for Visual AutoRegressive Modeling is accepted by **EMNLP (Findings) 2025**.
@@ -73,8 +74,25 @@ My research focuses on <span class="primary-gradient-text">computer vision</span
 
 <div class='paper-box floating-card'>
   <div class='paper-box-image'>
+    <div class="badge pulse-accent">ICLR 2027</div>
+    <img src='images/pub_images/iclr_2027_stb.png' alt="STB" width="100%">
+  </div>
+  <div class='paper-box-text'>
+    <h3><a href="" style="color: inherit; text-decoration: none;">Smooth Then Balance: Gradient Smoothing and Preference Anchoring for Multi-Objective Diffusion RL</a></h3>
+    <div class="authors"><strong>Ziqi Zhou</strong>, Xin Li, Haibo Yang, Xumin Liu, Zhiqiang Tao</div>
+    <div class="venue">In The Fifteenth International Conference on Learning Representations (ICLR 2027)</div>
+    <div class="links">
+      <!-- <a href="/cast/" class="btn-accent"><i class="fas fa-home"></i> Project</a> -->
+      <!-- <a href="https://arxiv.org/pdf/2612.06785" class="btn-accent"><i class="fas fa-file-alt"></i> ArXiv</a> -->
+      <!-- <a href="" class="btn-accent"><i class="fab fa-github"></i> Code</a> -->
+    </div>
+  </div>
+</div>
+
+<div class='paper-box floating-card'>
+  <div class='paper-box-image'>
     <div class="badge pulse-accent">IROS 2026</div>
-    <img src='images/pub_images/iros_2026_perception_var.png' alt="Visual Self-Refinement" width="100%">
+    <img src='images/pub_images/iros_2026_perception_var.png' alt="Perception-VAR" width="100%">
   </div>
   <div class='paper-box-text'>
     <h3><a href="" style="color: inherit; text-decoration: none;">Visual Autoregressive Modeling Through Online Multi-Scale Preference Optimization for Low-Level Image Perception</a></h3>
@@ -128,7 +146,7 @@ My research focuses on <span class="primary-gradient-text">computer vision</span
 <div class='paper-box floating-card'>
   <div class='paper-box-image'>
     <div class="badge pulse-accent">ECCV 2022</div>
-    <img src='images/pub_images/eccv_2022_ram_dsir.png' alt="RAM DSIR" width="100%">
+    <img src='images/pub_images/eccv_2022_ram_dsir.png' alt="RAM-DSIR" width="100%">
   </div>
   <div class='paper-box-text'>
     <h3><a href="" style="color: inherit; text-decoration: none;">Generalizable Medical Image Segmentation via Random Amplitude Mixup and Domain-Specific Image Restoration</a></h3>
