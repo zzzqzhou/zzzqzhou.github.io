@@ -83,8 +83,13 @@ My research focuses on <span class="primary-gradient-text">computer vision</span
     <div class="venue">In The Fifteenth International Conference on Learning Representations (ICLR 2027)</div>
     <div class="links">
       <!-- <a href="/cast/" class="btn-accent"><i class="fas fa-home"></i> Project</a> -->
-      <!-- <a href="https://arxiv.org/pdf/2612.06785" class="btn-accent"><i class="fas fa-file-alt"></i> ArXiv</a> -->
-      <!-- <a href="" class="btn-accent"><i class="fab fa-github"></i> Code</a> -->
+      <!-- <a href="https://arxiv.org/pdf/2612.06785" class="btn-accent"><i class="fas fa-file-alt"></i>ArXiv</a> -->
+      <a href="https://github.com/zzzqzhou/STB" class="btn-accent"><i class="fab fa-github"></i>Code</a>
+      <a href="https://huggingface.co/Ericzhourit/STB-SD3.5-Medium" class="btn-accent">
+        <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+            alt="Hugging Face"
+            style="width: 18px; height: 18px; vertical-align: middle; margin-right: 5px;">Model
+      </a>
     </div>
   </div>
 </div>
